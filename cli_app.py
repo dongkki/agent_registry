@@ -275,7 +275,6 @@ class AgentCLI:
             self.print_separator("*")
             return True
         else:
-            print("회원가입 실패ㅜㅜ")
             return False
             
     def login_user(self):

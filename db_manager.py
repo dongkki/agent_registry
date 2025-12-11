@@ -116,10 +116,10 @@ class DatabaseManager:
                 self.conn.commit()
                 
                 if row_cnt > 0:
-                    print(f"✅ 사용자 생성 완료: {user_name} (ID: {user_id})") 
+                    print(f"✅  사용자 생성 완료: {user_name} (ID: {user_id})") 
                     return True
                 else:
-                    print(f"⚠️ 사용자 이미 존재: {user_name} (ID: {user_id})")
+                    print(f"⚠️  사용자 이미 존재: {user_name} (ID: {user_id})")
                     return False
                     
             return True
