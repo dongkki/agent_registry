@@ -1,0 +1,16 @@
+{
+  "d761d8b1-67b8-46c3-92d7-fe5bc99f0f96": {
+    "id": "d761d8b1-67b8-46c3-92d7-fe5bc99f0f96",
+    "user_id": "user_12345",
+    "name": "report",
+    "agent_type": "보고서 작성",
+    "settings": {
+      "temperature": 0.5,
+      "max_tokens": 1500,
+      "format_markdown": true,
+      "include_structure": true
+    },
+    "created_at": "2025-12-10T10:54:47.729427",
+    "last_used": null
+  }
+}
